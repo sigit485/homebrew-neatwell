@@ -1,6 +1,6 @@
 cask "neatwell" do
-  version "0.1.0"
-  sha256 "b5783faa7133eded01c24f9e3e3f5db6d3fdff9b7ebd0d57790744f01a8720e5"
+  version "0.1.1"
+  sha256 "36a8d658f91ea6ff96e320d1a13c16fff3a1f69ecd657bb798e840766cc15eee"
 
   url "https://github.com/sigit485/neatwell/releases/download/v#{version}/Neatwell-#{version}.zip"
   name "Neatwell"
